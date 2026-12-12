@@ -1,5 +1,9 @@
 # AnyDesk IP Puller
 
+
+<img width="1920" height="1080" alt="Anydesk IP Puller Video" src="https://github.com/user-attachments/assets/ca13f05b-ab24-4f22-b3bd-1aead672c440" />
+
+
 Terminal UI (TUI) utility for observing peer IP addresses associated with active **AnyDesk** sessions in both directions:
 - **Outbound:** Tracks connection endpoints when you connect to a remote ID.
 - **Inbound:** Tracks connecting peers when another client initiates a session to your host.
